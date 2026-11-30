@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+Disallow: /Admin
+Disallow: /Admin.html
+Disallow: /AreaCliente
+Disallow: /AreaCliente.html
+Disallow: /Carrito
+Disallow: /Carrito.html
+Disallow: /Login
+Disallow: /Login.html
+
+Sitemap: https://xfcode.xyz/sitemap.xml

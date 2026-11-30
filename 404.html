@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página no encontrada - XF CODE</title>
+    <meta name="robots" content="noindex">
+    <script>
+        // En GitHub Pages las URLs sin extensión pueden no resolverse.
+        // Si llega una ruta como /Tienda, probamos con /Tienda.html.
+        (function () {
+            var path = location.pathname.replace(/\/+$/, '');
+            if (path && !/\.[a-z0-9]+$/i.test(path)) {
+                location.replace(path + '.html' + location.search + location.hash);
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="https://cdn.tailwindcss.com">
+    <style>
+        body { background: #050507; }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center text-white font-sans px-6">
+    <main class="text-center max-w-md">
+        <p class="text-red-500 font-black text-7xl mb-4">404</p>
+        <h1 class="text-2xl font-black mb-3">Esta página no existe</h1>
+        <p class="text-gray-400 mb-8">El enlace puede haber cambiado o el recurso ya no está disponible.</p>
+        <a href="/" class="inline-flex items-center gap-2 bg-red-600 hover:bg-red-500 text-white font-bold py-3 px-6 rounded-xl transition-colors">
+            Volver a la tienda
+        </a>
+    </main>
+</body>
+</html>
