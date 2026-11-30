@@ -3,9 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <title>Producto - XF CODE</title>
     <meta name="description" content="Detalles del producto en XF CODE. Compra segura y descarga inmediata.">
-    <meta name="theme-color" content="#ff0000">
+    <meta name="theme-color" content="#32d92e">
     <meta property="og:type" content="product">
     <meta property="og:site_name" content="XF CODE">
     <meta property="og:title" content="Producto - XF CODE">
@@ -19,9 +22,9 @@
                 extend: {
                     colors: {
                         red: {
-                            50: '#fff5f5', 100: '#ffe0e0', 200: '#ffb3b3', 300: '#ff8080',
-                            400: '#ff4040', 500: '#ff0000', 600: '#e60000', 700: '#cc0000',
-                            800: '#b30000', 900: '#990000', 950: '#660000'
+                            50: '#f5fff5', 100: '#e0fae0', 200: '#b3f5b1', 300: '#7feb7c',
+                            400: '#4be447', 500: '#32d92e', 600: '#2ab826', 700: '#22961f',
+                            800: '#1e841c', 900: '#1a7a18', 950: '#125c10'
                         }
                     }
                 }
@@ -35,17 +38,17 @@
 
     <style>
         :root {
-            --primary: #ff0000;
-            --primary-dark: #990000;
+            --primary: #32d92e;
+            --primary-dark: #1a7a18;
             --bg-dark: #050507;
             --card-bg: rgba(20, 5, 5, 0.7);
-            --border-color: rgba(255, 0, 0, 0.2);
+            --border-color: rgba(50,217,46, 0.2);
         }
         
         body {
             background-color: var(--bg-dark);
             color: #f3f4f6;
-            font-family: 'Segoe UI', system-ui, sans-serif;
+            font-family: 'Manrope', system-ui, sans-serif;
             min-height: 100vh;
             overflow-x: hidden;
         }
@@ -59,7 +62,7 @@
         }
 
         .btn-primary {
-            background: linear-gradient(to right, #e60000, #990000);
+            background: linear-gradient(to right, #2ab826, #1a7a18);
             transition: all 0.3s ease;
             box-shadow: 0 4px 15px rgba(230, 0, 0, 0.3);
         }
@@ -75,8 +78,8 @@
             transition: all 0.3s ease;
         }
         .btn-secondary:hover {
-            border-color: rgba(255, 0, 0, 0.5);
-            background: rgba(255, 0, 0, 0.05);
+            border-color: rgba(50,217,46, 0.5);
+            background: rgba(50,217,46, 0.05);
         }
 
         .glass-panel {
@@ -190,8 +193,8 @@
 
         ::-webkit-scrollbar { width: 8px; height: 8px; }
         ::-webkit-scrollbar-track { background: #0a0505; }
-        ::-webkit-scrollbar-thumb { background: #660000; border-radius: 4px; }
-        ::-webkit-scrollbar-thumb:hover { background: #990000; }
+        ::-webkit-scrollbar-thumb { background: #125c10; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #1a7a18; }
 
         .badge-gratis {
             color: #4ade80;
@@ -234,7 +237,7 @@
             to { transform: translateY(0); opacity: 1; }
         }
         .cart-header {
-            background: #e60000;
+            background: #2ab826;
             padding: 1rem 1.5rem;
             display: flex;
             justify-content: space-between;
@@ -882,7 +885,7 @@
                     if(p.x < 0 || p.x > w) p.vx *= -1;
                     if(p.y < 0 || p.y > h) p.vy *= -1;
                     
-                    ctx.fillStyle = 'rgba(255, 0, 0, 0.5)';
+                    ctx.fillStyle = 'rgba(50,217,46, 0.5)';
                     ctx.beginPath(); ctx.arc(p.x, p.y, 2, 0, Math.PI*2); ctx.fill();
 
                     for(let j=i; j<points.length; j++) {
@@ -890,7 +893,7 @@
                         let dx = p.x - p2.x, dy = p.y - p2.y;
                         let dist = Math.sqrt(dx*dx + dy*dy);
                         if(dist < 150) {
-                            ctx.strokeStyle = `rgba(255, 0, 0, ${1 - dist/150})`;
+                            ctx.strokeStyle = `rgba(50,217,46, ${1 - dist/150})`;
                             ctx.lineWidth = 0.5;
                             ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p2.x, p2.y); ctx.stroke();
                         }
