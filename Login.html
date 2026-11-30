@@ -35,11 +35,11 @@
         
         :root {
             --primary: #32d92e;
-            --bg-dark: #050507;
+            --bg-dark: #0b0c0b;
         }
         
         body {
-            background-color: #050507;
+            background-color: #0b0c0b;
             color: #f3f4f6;
             font-family: 'Manrope', system-ui, sans-serif;
             min-height: 100vh;
@@ -114,8 +114,15 @@
             filter: brightness(1.1);
         }
     </style>
+<style>@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }</style>
 </head>
 <body>
+<div class="v2-topbar overflow-hidden border-b border-[#1d201e] bg-[#0b0c0b]">
+  <div class="v2-topbar-track flex gap-8 whitespace-nowrap py-2 text-xs text-[#8f9792] animate-[marquee_28s_linear_infinite]">
+    <span>? Scripts premium para FiveM</span><span>? Entrega inmediata</span><span>? Soporte de por vida</span><span>? Licencia protegida</span><span>? PayPal y tarjetas</span><span>? Panel de administraci?n</span>
+    <span aria-hidden="true">? Scripts premium para FiveM</span><span aria-hidden="true">? Entrega inmediata</span><span aria-hidden="true">? Soporte de por vida</span><span aria-hidden="true">? Licencia protegida</span><span aria-hidden="true">? PayPal y tarjetas</span><span aria-hidden="true">? Panel de administraci?n</span>
+  </div>
+</div>
 
     <!-- Fondo de malla y manchas -->
     <div class="bg-mesh">

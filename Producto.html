@@ -40,7 +40,7 @@
         :root {
             --primary: #32d92e;
             --primary-dark: #1a7a18;
-            --bg-dark: #050507;
+            --bg-dark: #0b0c0b;
             --card-bg: rgba(20, 5, 5, 0.7);
             --border-color: rgba(50,217,46, 0.2);
         }
@@ -192,7 +192,7 @@
         }
 
         ::-webkit-scrollbar { width: 8px; height: 8px; }
-        ::-webkit-scrollbar-track { background: #0a0505; }
+        ::-webkit-scrollbar-track { background: #0b0c0b; }
         ::-webkit-scrollbar-thumb { background: #125c10; border-radius: 4px; }
         ::-webkit-scrollbar-thumb:hover { background: #1a7a18; }
 
@@ -223,7 +223,7 @@
             display: flex;
         }
         .cart-modal-content, .login-card {
-            background: #150a0a;
+            background: #0b0c0b;
             width: 90%;
             max-width: 480px;
             border-radius: 16px;
@@ -257,7 +257,7 @@
             display: flex;
             align-items: center;
             gap: 1rem;
-            background: #0d0505;
+            background: #0b0c0b;
             padding: 0.75rem;
             border-radius: 12px;
             margin-bottom: 0.75rem;
@@ -288,6 +288,7 @@
             opacity: 1;
         }
     </style>
+<style>@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }</style>
 </head>
 <body class="relative">
 
@@ -308,7 +309,13 @@
         </div>
     </div>
 
-    <header class="relative z-10 border-b border-white/5 bg-black/40 backdrop-blur-md sticky top-0">
+    <div class="v2-topbar overflow-hidden border-b border-[#1d201e] bg-[#0b0c0b]">
+  <div class="v2-topbar-track flex gap-8 whitespace-nowrap py-2 text-xs text-[#8f9792] animate-[marquee_28s_linear_infinite]">
+    <span>? Scripts premium para FiveM</span><span>? Entrega inmediata</span><span>? Soporte de por vida</span><span>? Licencia protegida</span><span>? PayPal y tarjetas</span><span>? Panel de administraci?n</span>
+    <span aria-hidden="true">? Scripts premium para FiveM</span><span aria-hidden="true">? Entrega inmediata</span><span aria-hidden="true">? Soporte de por vida</span><span aria-hidden="true">? Licencia protegida</span><span aria-hidden="true">? PayPal y tarjetas</span><span aria-hidden="true">? Panel de administraci?n</span>
+  </div>
+</div>
+<header class="relative z-10 border-b border-white/5 bg-black/40 backdrop-blur-md sticky top-0">
         <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
             <div class="flex items-center gap-3 cursor-pointer" onclick="window.location.href='/'">
                 <img src="files/XF_LOGO.png" alt="XF CODE" class="w-8 h-8 rounded object-cover">
@@ -421,7 +428,7 @@
             <div class="cart-body custom-scrollbar">
                 <div id="cart-items" class="space-y-3"></div>
                 <div id="cart-empty" class="hidden text-center py-8">
-                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-[#0d0505] flex items-center justify-center">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-[#0b0c0b] flex items-center justify-center">
                         <i class="fas fa-shopping-cart text-gray-600 text-2xl"></i>
                     </div>
                     <p class="text-gray-400 mb-2">Tu carrito está vacío</p>

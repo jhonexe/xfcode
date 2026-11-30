@@ -49,7 +49,7 @@
     <style>
         @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
         :root {
-            --bg-body: #050507;
+            --bg-body: #0b0c0b;
             --bg-card: rgba(20, 10, 10, 0.6);
             --primary: #32d92e;
             --text-muted: #9496a1;
@@ -60,7 +60,7 @@
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
-            background-color: #050507;
+            background-color: #0b0c0b;
             color: #f3f4f6;
             font-family: 'Manrope', system-ui, sans-serif;
             min-height: 100vh;
@@ -118,7 +118,7 @@
 
         .config-panel-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(4px); z-index: 100; opacity: 0; pointer-events: none; transition: opacity 0.3s ease; }
         .config-panel-overlay.active { opacity: 1; pointer-events: auto; }
-        .config-panel { position: fixed; top: 0; right: -400px; width: 350px; height: 100vh; background: linear-gradient(180deg, #150a0a 0%, #0a0505 100%); border-left: 1px solid rgba(50,217,46, 0.3); box-shadow: -10px 0 40px rgba(0,0,0,0.8); z-index: 101; transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1); padding: 24px; overflow-y: auto; }
+        .config-panel { position: fixed; top: 0; right: -400px; width: 350px; height: 100vh; background: linear-gradient(180deg, #0b0c0b 0%, #0b0c0b 100%); border-left: 1px solid rgba(50,217,46, 0.3); box-shadow: -10px 0 40px rgba(0,0,0,0.8); z-index: 101; transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1); padding: 24px; overflow-y: auto; }
         .config-panel.active { right: 0; }
         .config-menu-item { display: flex; align-items: center; gap: 12px; padding: 14px 16px; margin-bottom: 8px; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 12px; cursor: pointer; transition: all 0.2s; text-decoration: none; color: inherit; }
         .config-menu-item:hover { background: rgba(50,217,46, 0.1); border-color: rgba(50,217,46, 0.4); transform: translateX(-4px); }
@@ -128,7 +128,7 @@
 
         .user-panel-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(4px); z-index: 100; opacity: 0; pointer-events: none; transition: opacity 0.3s ease; }
         .user-panel-overlay.active { opacity: 1; pointer-events: auto; }
-        .user-panel { position: fixed; top: 0; left: -400px; width: 350px; height: 100vh; background: linear-gradient(180deg, #150a0a 0%, #0a0505 100%); border-right: 1px solid rgba(50,217,46, 0.3); box-shadow: 10px 0 40px rgba(0,0,0,0.8); z-index: 101; transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1); padding: 24px; overflow-y: auto; }
+        .user-panel { position: fixed; top: 0; left: -400px; width: 350px; height: 100vh; background: linear-gradient(180deg, #0b0c0b 0%, #0b0c0b 100%); border-right: 1px solid rgba(50,217,46, 0.3); box-shadow: 10px 0 40px rgba(0,0,0,0.8); z-index: 101; transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1); padding: 24px; overflow-y: auto; }
         .user-panel.active { left: 0; }
         .user-panel-header { text-align: center; padding-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 24px; }
         .user-panel-avatar { width: 100px; height: 100px; border-radius: 50%; border: 3px solid #32d92e; margin: 0 auto 16px; box-shadow: 0 0 20px rgba(50,217,46, 0.4); }
@@ -245,7 +245,7 @@
             right: -400px; /* Comienza fuera de la pantalla a la derecha */
             width: 350px; 
             height: 100vh; 
-            background: linear-gradient(180deg, #150a0a 0%, #0a0505 100%); 
+            background: linear-gradient(180deg, #0b0c0b 0%, #0b0c0b 100%); 
             border-left: 1px solid rgba(50,217,46, 0.3); 
             box-shadow: -10px 0 40px rgba(0,0,0,0.8); 
             z-index: 101; 
@@ -336,7 +336,7 @@
         }
     </style>
 </head>
-<body class="min-h-screen flex flex-col justify-between bg-gradient-to-b from-[#150a0a] to-[#0a0505] relative">
+<body class="min-h-screen flex flex-col justify-between bg-gradient-to-b from-[#0b0c0b] to-[#0b0c0b] relative">
 
     <div class="bg-mesh">
         <div class="mesh-blob blob-1"></div>
@@ -347,7 +347,7 @@
 
     <!-- LOGIN MODAL -->
     <div id="login-modal" class="hidden fixed inset-0 bg-black/80 z-[60] flex items-center justify-center px-4 backdrop-blur-sm transition-opacity duration-300">
-        <div class="max-w-md w-full bg-[#150a0a] border red-border rounded-2xl p-8 text-center shadow-[0_0_40px_rgba(50,217,46,0.2)] relative transform transition-all scale-100">
+        <div class="max-w-md w-full bg-[#0b0c0b] border red-border rounded-2xl p-8 text-center shadow-[0_0_40px_rgba(50,217,46,0.2)] relative transform transition-all scale-100">
             <button onclick="closeLoginModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white transition-colors"><i class="fas fa-times text-xl"></i></button>
             <img src="files/XF_LOGO.png" alt="XF CODE" class="mx-auto w-20 h-20 rounded-xl mb-6 object-cover shadow-lg border-2 border-red-600">
             <h1 class="text-3xl font-black text-white mb-2 tracking-wide uppercase">XF <span class="text-red-400 red-glow">CODE</span></h1>
@@ -367,7 +367,7 @@
                     <i class="fas fa-arrow-left"></i> Volver a la Tienda
                 </button>
                 <div class="grid md:grid-cols-2 gap-8 mb-8">
-                    <div class="bg-[#150a0a] border border-red-900/50 rounded-2xl p-6 relative overflow-hidden">
+                    <div class="bg-[#0b0c0b] border border-red-900/50 rounded-2xl p-6 relative overflow-hidden">
                         <div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-red-600/20 to-transparent"></div>
                         <div class="relative z-10">
                             <div class="flex justify-between items-start mb-4">
@@ -399,11 +399,11 @@
                             <button id="detail-buy-btn" onclick="buyFromDetail()" class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-3 transition-all shadow-lg shadow-red-900/30 text-lg">
                                 <i class="fab fa-discord text-xl"></i> Iniciar Sesión para Comprar
                             </button>
-                            <button onclick="closeProductDetailModal()" class="w-full bg-[#150a0a] border border-red-900/50 hover:border-red-600/50 text-gray-300 font-semibold py-4 rounded-xl transition-all">Volver a la Tienda</button>
+                            <button onclick="closeProductDetailModal()" class="w-full bg-[#0b0c0b] border border-red-900/50 hover:border-red-600/50 text-gray-300 font-semibold py-4 rounded-xl transition-all">Volver a la Tienda</button>
                         </div>
                     </div>
                 </div>
-                <div class="bg-[#150a0a] border border-red-900/50 rounded-2xl p-6 md:p-8">
+                <div class="bg-[#0b0c0b] border border-red-900/50 rounded-2xl p-6 md:p-8">
                     <div class="flex items-center gap-3 mb-6"><i class="fas fa-list-ul text-red-500 text-2xl"></i><h2 class="text-2xl font-bold text-white">Descripción del Producto</h2></div>
                     <div id="detail-description" class="text-gray-300 space-y-4 leading-relaxed"></div>
                     <div class="mt-8 pt-8 border-t border-red-900/50">
@@ -528,7 +528,7 @@
                 <span aria-hidden="true">● Scripts premium para FiveM</span><span aria-hidden="true">● Entrega inmediata</span><span aria-hidden="true">● Soporte de por vida</span><span aria-hidden="true">● Licencia protegida</span><span aria-hidden="true">● PayPal y tarjetas</span><span aria-hidden="true">● Panel de administración</span>
             </div>
         </div>
-        <header class="bg-[#0d0505]/90 backdrop-blur border-b red-border sticky top-0 z-50 px-6 py-4 flex justify-between items-center">
+        <header class="bg-[#0b0c0b]/90 backdrop-blur border-b red-border sticky top-0 z-50 px-6 py-4 flex justify-between items-center">
             <div class="flex items-center gap-3 cursor-pointer" onclick="location.reload()" title="Actualizar página">
                 <img src="files/XF_LOGO.png" alt="XF CODE" class="w-9 h-9 rounded-lg object-cover">
                 <span class="text-white font-black tracking-widest text-lg">XF <span class="text-red-400">CODE</span></span>
@@ -539,17 +539,17 @@
                 <a href="#" onclick="showPage('preguntas')" data-page="preguntas" class="nav-link hover:text-red-400 transition-colors">Preguntas</a>
             </nav>
             <div class="flex items-center gap-3">
-                <a href="Carrito" class="relative bg-[#150a0a] hover:bg-[#1a0a0a] border border-red-900/50 w-10 h-10 rounded-full flex items-center justify-center transition-all group">
+                <a href="Carrito" class="relative bg-[#0b0c0b] hover:bg-[#141614] border border-red-900/50 w-10 h-10 rounded-full flex items-center justify-center transition-all group">
                     <i class="fas fa-shopping-cart text-gray-300 group-hover:text-white transition-colors"></i>
                     <span id="cart-count" class="cart-badge hidden">0</span>
                 </a>
-                <button id="logout-btn" onclick="logout()" class="hidden bg-[#150a0a] hover:bg-[#1a0a0a] border border-red-900/50 text-red-400 hover:text-red-300 px-4 py-2 rounded-lg flex items-center gap-2 transition-all text-sm font-semibold">
+                <button id="logout-btn" onclick="logout()" class="hidden bg-[#0b0c0b] hover:bg-[#141614] border border-red-900/50 text-red-400 hover:text-red-300 px-4 py-2 rounded-lg flex items-center gap-2 transition-all text-sm font-semibold">
                     <i class="fas fa-sign-out-alt"></i> <span class="hidden sm:inline">Salir</span>
                 </button>
                 <button id="login-btn" onclick="openLoginModal()" class="bg-[#5865F2] hover:bg-[#4752C4] text-white font-bold py-2 px-5 rounded-lg flex items-center gap-2 transition-all text-sm shadow-lg shadow-blue-900/20">
                     <i class="fab fa-discord"></i> Acceder
                 </button>
-                <div id="user-section" class="hidden flex items-center gap-3 bg-[#150a0a] px-3 py-1.5 rounded-full border border-red-900/50 cursor-pointer hover:border-red-600 transition-all group" onclick="toggleUserPanel()">
+                <div id="user-section" class="hidden flex items-center gap-3 bg-[#0b0c0b] px-3 py-1.5 rounded-full border border-red-900/50 cursor-pointer hover:border-red-600 transition-all group" onclick="toggleUserPanel()">
                     <img id="user-avatar" src="" alt="Avatar" class="w-8 h-8 rounded-full border border-red-500 group-hover:border-red-400 transition-colors">
                     <div class="flex flex-col items-start leading-none">
                         <span id="user-name" class="text-white font-semibold text-sm pr-2 group-hover:text-red-300 transition-colors">...</span>
@@ -571,27 +571,27 @@
                         <button onclick="showPage('productos')" class="bg-red-600 hover:bg-red-700 text-white font-black px-8 py-4 rounded-xl shadow-lg shadow-red-600/20 transition-all transform hover:scale-[1.02] flex items-center justify-center gap-2 uppercase tracking-wider">
                             Ver Recursos <i class="fas fa-arrow-right text-xs"></i>
                         </button>
-                        <a href="#" id="discord-invite-link" target="_blank" class="bg-[#150a0a] border border-red-800/40 hover:border-red-500 text-white font-bold px-8 py-4 rounded-xl transition-all flex items-center justify-center gap-2">
+                        <a href="#" id="discord-invite-link" target="_blank" class="bg-[#0b0c0b] border border-red-800/40 hover:border-red-500 text-white font-bold px-8 py-4 rounded-xl transition-all flex items-center justify-center gap-2">
                             <i class="fab fa-discord"></i> Discord
                         </a>
                     </div>
                     <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10">
-                        <div class="bg-[#150a0a] border border-red-950/40 rounded-2xl p-4 text-center">
+                        <div class="bg-[#0b0c0b] border border-red-950/40 rounded-2xl p-4 text-center">
                             <i class="fas fa-user-check text-red-400 text-xl mb-2"></i>
                             <p id="stat-usuarios" class="text-2xl font-black text-white">+1</p>
                             <p class="text-xs text-gray-400 uppercase">Usuarios Registrados</p>
                         </div>
-                        <div class="bg-[#150a0a] border border-red-950/40 rounded-2xl p-4 text-center">
+                        <div class="bg-[#0b0c0b] border border-red-950/40 rounded-2xl p-4 text-center">
                             <i class="fas fa-users text-red-400 text-xl mb-2"></i>
                             <p id="stat-clientes" class="text-2xl font-black text-white">+0</p>
                             <p class="text-xs text-gray-400 uppercase">Clientes</p>
                         </div>
-                        <div class="bg-[#150a0a] border border-red-950/40 rounded-2xl p-4 text-center">
+                        <div class="bg-[#0b0c0b] border border-red-950/40 rounded-2xl p-4 text-center">
                             <i class="fas fa-box text-red-400 text-xl mb-2"></i>
                             <p id="stat-productos" class="text-2xl font-black text-white">+0</p>
                             <p class="text-xs text-gray-400 uppercase">Productos</p>
                         </div>
-                        <div class="bg-[#150a0a] border border-red-950/40 rounded-2xl p-4 text-center">
+                        <div class="bg-[#0b0c0b] border border-red-950/40 rounded-2xl p-4 text-center">
                             <i class="fas fa-shopping-cart text-red-400 text-xl mb-2"></i>
                             <p id="stat-ventas" class="text-2xl font-black text-white">+0</p>
                             <p class="text-xs text-gray-400 uppercase">Ventas</p>
@@ -608,8 +608,8 @@
             <!-- Buscador y botón de filtros -->
             <div class="flex flex-col md:flex-row gap-3 mb-6">
                 <div class="flex-1 flex gap-3">
-                    <input id="search-input" oninput="renderProducts()" type="text" placeholder="Buscar productos..." class="flex-1 bg-[#150a0a] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500">
-                    <button onclick="toggleFilterPanel()" class="bg-[#150a0a] border border-red-950/40 hover:border-red-500 text-white px-4 py-3 rounded-xl transition-all flex items-center gap-2">
+                    <input id="search-input" oninput="renderProducts()" type="text" placeholder="Buscar productos..." class="flex-1 bg-[#0b0c0b] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500">
+                    <button onclick="toggleFilterPanel()" class="bg-[#0b0c0b] border border-red-950/40 hover:border-red-500 text-white px-4 py-3 rounded-xl transition-all flex items-center gap-2">
                         <i class="fas fa-filter"></i> <span class="hidden sm:inline">Filtros</span>
                     </button>
                 </div>
@@ -623,11 +623,11 @@
         <section id="page-preguntas" class="page max-w-4xl w-full mx-auto px-6 py-12">
             <h2 class="text-3xl md:text-4xl font-black text-white uppercase tracking-tight mb-8 text-center md:text-left">Preguntas <span class="text-red-400">Frecuentes</span></h2>
             <div class="space-y-4">
-                <div class="bg-[#150a0a] border border-red-950/40 rounded-2xl p-5">
+                <div class="bg-[#0b0c0b] border border-red-950/40 rounded-2xl p-5">
                     <h3 class="text-white font-bold mb-2"><i class="fas fa-circle-question text-red-400 mr-2"></i>¿Cómo compro un producto?</h3>
                     <p class="text-gray-400 text-sm">Agrega productos al carrito y completa tu pago de forma segura con PayPal. Una vez confirmado, recibirás acceso inmediato y el rol de Cliente.</p>
                 </div>
-                <div class="bg-[#150a0a] border border-red-950/40 rounded-2xl p-5">
+                <div class="bg-[#0b0c0b] border border-red-950/40 rounded-2xl p-5">
                     <h3 class="text-white font-bold mb-2"><i class="fas fa-circle-question text-red-400 mr-2"></i>¿Recibo soporte tras la compra?</h3>
                     <p class="text-gray-400 text-sm">Sí, todos los productos incluyen soporte de instalación a través de nuestro Discord.</p>
                 </div>
@@ -636,15 +636,15 @@
 
         <section id="page-admin" class="page max-w-3xl w-full mx-auto px-6 py-12">
             <h2 class="text-3xl font-black text-white uppercase tracking-tight mb-8 flex items-center gap-3"><i class="fas fa-user-shield text-red-400"></i> Panel de Admin (Legacy)</h2>
-            <div id="admin-upload-section" class="bg-[#150a0a] border border-red-950/40 rounded-2xl p-6 mb-6">
+            <div id="admin-upload-section" class="bg-[#0b0c0b] border border-red-950/40 rounded-2xl p-6 mb-6">
                 <h3 class="text-white font-bold mb-4 flex items-center gap-2"><i class="fas fa-plus-circle text-red-400"></i> Agregar Nuevo Producto</h3>
                 <form id="product-form" onsubmit="handleProductSubmit(event)" class="space-y-4">
-                    <div><label class="block text-gray-300 text-sm font-semibold mb-2">Nombre del Producto *</label><input type="text" id="prod-name" required class="w-full bg-[#0d0505] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500" placeholder="Ej: Script de Admin"></div>
-                    <div><label class="block text-gray-300 text-sm font-semibold mb-2">Precio (USD) *</label><input type="number" id="prod-price" required step="0.01" min="0" class="w-full bg-[#0d0505] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500" placeholder="10.00"></div>
-                    <div><label class="block text-gray-300 text-sm font-semibold mb-2">Categoría</label><select id="prod-category" class="w-full bg-[#0d0505] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-red-500"><option value="Scripts">Scripts</option><option value="Modelajes">Modelajes</option><option value="Mappings">Mappings</option><option value="Webs">Sitios Web</option><option value="Bots">Bots Discord</option><option value="Otros">Otros</option></select></div>
-                    <div><label class="block text-gray-300 text-sm font-semibold mb-2">Descripción/Detalle *</label><textarea id="prod-description" required rows="4" class="w-full bg-[#0d0505] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500" placeholder="Describe las características del producto..."></textarea></div>
+                    <div><label class="block text-gray-300 text-sm font-semibold mb-2">Nombre del Producto *</label><input type="text" id="prod-name" required class="w-full bg-[#0b0c0b] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500" placeholder="Ej: Script de Admin"></div>
+                    <div><label class="block text-gray-300 text-sm font-semibold mb-2">Precio (USD) *</label><input type="number" id="prod-price" required step="0.01" min="0" class="w-full bg-[#0b0c0b] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500" placeholder="10.00"></div>
+                    <div><label class="block text-gray-300 text-sm font-semibold mb-2">Categoría</label><select id="prod-category" class="w-full bg-[#0b0c0b] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-red-500"><option value="Scripts">Scripts</option><option value="Modelajes">Modelajes</option><option value="Mappings">Mappings</option><option value="Webs">Sitios Web</option><option value="Bots">Bots Discord</option><option value="Otros">Otros</option></select></div>
+                    <div><label class="block text-gray-300 text-sm font-semibold mb-2">Descripción/Detalle *</label><textarea id="prod-description" required rows="4" class="w-full bg-[#0b0c0b] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500" placeholder="Describe las características del producto..."></textarea></div>
                     <div><label class="block text-gray-300 text-sm font-semibold mb-2">Fotos del Producto (Múltiples) *</label><div class="border-2 border-dashed border-red-900/40 rounded-xl p-4 text-center hover:border-red-500/50 transition-colors"><input type="file" id="prod-images" accept="image/*" multiple required onchange="previewMultipleImages(this)" class="hidden"><label for="prod-images" class="cursor-pointer block"><i class="fas fa-cloud-upload-alt text-3xl text-red-400 mb-2"></i><p class="text-gray-400 text-sm">Haz clic para subir imágenes</p><p class="text-gray-500 text-xs mt-1">Puedes seleccionar varias imágenes a la vez (máx. 800x600)</p></label><div id="multiple-images-preview" class="multiple-preview-container"></div></div></div>
-                    <div><label class="block text-gray-300 text-sm font-semibold mb-2"><i class="fab fa-google-drive text-red-400 mr-1"></i>Enlace de Google Drive del Producto *</label><input type="url" id="prod-file-link" required class="w-full bg-[#0d0505] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500" placeholder="https://drive.google.com/file/d/.../view?usp=sharing"><p class="text-gray-500 text-xs mt-1">El cliente será llevado a este enlace al pulsar Descargar</p></div>
+                    <div><label class="block text-gray-300 text-sm font-semibold mb-2"><i class="fab fa-google-drive text-red-400 mr-1"></i>Enlace de Google Drive del Producto *</label><input type="url" id="prod-file-link" required class="w-full bg-[#0b0c0b] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500" placeholder="https://drive.google.com/file/d/.../view?usp=sharing"><p class="text-gray-500 text-xs mt-1">El cliente será llevado a este enlace al pulsar Descargar</p></div>
                     <button type="submit" class="w-full bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-bold py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-red-900/30"><i class="fas fa-plus"></i> Agregar Producto</button>
                 </form>
                 <div class="mt-6 pt-6 border-t border-red-950/40">
@@ -652,7 +652,7 @@
                     <div id="admin-products-list" class="space-y-2 max-h-60 overflow-y-auto custom-scrollbar"><p class="text-gray-500 text-sm">Cargando productos...</p></div>
                 </div>
             </div>
-            <div id="admin-users-section" class="bg-[#150a0a] border border-red-950/40 rounded-2xl p-6">
+            <div id="admin-users-section" class="bg-[#0b0c0b] border border-red-950/40 rounded-2xl p-6">
                 <h3 class="text-white font-bold mb-4"><i class="fas fa-users text-red-400 mr-2"></i>Usuarios Locales</h3>
                 <div id="admin-users-list" class="space-y-2 max-h-96 overflow-y-auto custom-scrollbar"><p class="text-gray-500 text-sm">La lista de usuarios se gestiona localmente en este navegador.</p></div>
             </div>
@@ -698,7 +698,7 @@
         </div>
     </div>
 
-    <footer class="relative z-10 bg-[#080505] text-center py-6 border-t border-red-950/30 text-xs text-gray-500">
+    <footer class="relative z-10 bg-[#0b0c0b] text-center py-6 border-t border-red-950/30 text-xs text-gray-500">
         <p>&copy; 2026 XF CODE. Todos los derechos reservados.</p>
     </footer>
 
@@ -1145,7 +1145,7 @@ function clearFilters() {
                     const priceClass = currentPrice === 0 ? 'text-green-400' : 'text-red-400';
                     priceHtml = `<p class="${priceClass} text-sm font-bold">${priceDisplay}</p>`;
                 }
-                return `<div class="flex items-center gap-3 bg-[#0d0505] border border-red-950/40 rounded-xl px-4 py-2.5">
+                return `<div class="flex items-center gap-3 bg-[#0b0c0b] border border-red-950/40 rounded-xl px-4 py-2.5">
                     <img src="${p.image_url}" class="w-10 h-10 rounded-lg object-cover">
                     <div class="flex-grow min-w-0">
                         <p class="text-white text-sm font-semibold truncate">${escapeHTML(p.name)}</p>
@@ -1206,7 +1206,7 @@ function clearFilters() {
             document.getElementById('detail-description').innerHTML = `<p>${description}</p><p class="mt-4"><strong>Características principales:</strong></p><ul class="list-disc list-inside space-y-2 ml-4"><li>Acceso inmediato tras la compra</li><li>Soporte técnico incluido</li><li>Actualizaciones gratuitas</li><li>Compatible con MTA:SA</li>${product.category ? `<li>Categoría: ${product.category}</li>` : ''}</ul>`;
             
             const features = generateFeatures(product);
-            document.getElementById('detail-features').innerHTML = features.map(f => `<div class="flex items-center gap-3 bg-[#0d0505] border border-red-950/40 rounded-lg p-3"><i class="fas fa-check-circle text-green-400"></i><span class="text-gray-300 text-sm">${f}</span></div>`).join('');
+            document.getElementById('detail-features').innerHTML = features.map(f => `<div class="flex items-center gap-3 bg-[#0b0c0b] border border-red-950/40 rounded-lg p-3"><i class="fas fa-check-circle text-green-400"></i><span class="text-gray-300 text-sm">${f}</span></div>`).join('');
             
             const buyBtn = document.getElementById('detail-buy-btn');
             const alreadyOwned = currentUser && myAssignedProductIds.has(product.id);
@@ -1393,7 +1393,7 @@ function clearFilters() {
             const allUsers = JSON.parse(localStorage.getItem('papeleta_all_users') || '[]');
             if (allUsers.length === 0) { container.innerHTML = `<p class="text-gray-500 text-sm">Aún no hay usuarios registrados localmente.</p>`; return; }
             container.innerHTML = allUsers.map(u => `
-                <div class="flex items-center gap-3 bg-[#0d0505] border border-red-950/40 rounded-xl px-4 py-2.5">
+                <div class="flex items-center gap-3 bg-[#0b0c0b] border border-red-950/40 rounded-xl px-4 py-2.5">
                     <img src="${u.avatar ? `https://cdn.discordapp.com/avatars/${u.discord_id}/${u.avatar}.png` : 'https://cdn.discordapp.com/embed/avatars/0.png'}" class="w-8 h-8 rounded-full border border-red-700">
                     <div class="flex-grow">
                         <p class="text-white text-sm font-semibold">${escapeHTML(u.username || 'Desconocido')} ${u.role === 'support' ? '<span class="text-xs bg-red-950/60 border border-red-700 text-red-300 px-2 py-0.5 rounded-md ml-1">Soporte</span>' : ''} ${u.role === 'cliente' ? '<span class="text-xs bg-green-950/60 border border-green-700 text-green-300 px-2 py-0.5 rounded-md ml-1">Cliente</span>' : ''}</p>
@@ -1521,12 +1521,12 @@ function clearFilters() {
                 const alreadyOwned = currentUser && myAssignedProductIds.has(p.id);
                 
                 return `
-                <div class="bg-[#150a0a] border ${alreadyOwned ? 'border-green-600/50' : 'border-red-950/40'} rounded-2xl overflow-hidden shadow-xl group hover:border-red-600/40 transition-all relative">
+                <div class="bg-[#0b0c0b] border ${alreadyOwned ? 'border-green-600/50' : 'border-red-950/40'} rounded-2xl overflow-hidden shadow-xl group hover:border-red-600/40 transition-all relative">
                     ${alreadyOwned ? '<span class="absolute top-3 right-3 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full z-10"><i class="fas fa-check mr-1"></i>YA LO TIENE</span>' : ''}
                     ${discountBadge}
                     <div class="product-card-img-container relative overflow-hidden">
-                        <img src="${escapeHTML(p.image_url || '')}" alt="${escapeHTML(p.name)}" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300 bg-[#0d0505]">
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#150a0a] to-transparent opacity-60 pointer-events-none"></div>
+                        <img src="${escapeHTML(p.image_url || '')}" alt="${escapeHTML(p.name)}" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300 bg-[#0b0c0b]">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0b0c0b] to-transparent opacity-60 pointer-events-none"></div>
                     </div>
                     <div class="p-5">
                         <h4 class="text-xl font-bold text-white mb-2">${escapeHTML(p.name)}</h4>
@@ -1539,12 +1539,12 @@ function clearFilters() {
                         ${alreadyOwned ? `
                             <div class="grid grid-cols-2 gap-2">
                                 <button onclick="window.location.href='AreaCliente'" class="bg-green-600 hover:bg-green-700 text-white text-sm font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2"><i class="fas fa-download"></i> Descargar</button>
-                                <a href="Producto?id=${p.id}" class="bg-[#0d0505] hover:bg-[#150a0a] border border-red-800/50 text-gray-300 text-sm font-semibold py-3 rounded-xl transition-all text-center no-underline flex items-center justify-center gap-2"><i class="fas fa-eye"></i> Ver</a>
+                                <a href="Producto?id=${p.id}" class="bg-[#0b0c0b] hover:bg-[#0b0c0b] border border-red-800/50 text-gray-300 text-sm font-semibold py-3 rounded-xl transition-all text-center no-underline flex items-center justify-center gap-2"><i class="fas fa-eye"></i> Ver</a>
                             </div>
                         ` : `
                             <div class="grid grid-cols-2 gap-2">
                                 <button onclick="addToCart('${p.id}')" class="bg-red-600 hover:bg-red-700 text-white text-sm font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2 shadow-lg shadow-red-900/30"><i class="fas fa-cart-plus"></i> Añadir</button>
-                                <a href="Producto?id=${p.id}" class="bg-[#0d0505] hover:bg-[#1a0a0a] border border-red-800/50 text-gray-300 hover:text-white text-sm font-semibold py-3 rounded-xl transition-all text-center no-underline flex items-center justify-center gap-2"><i class="fas fa-info-circle"></i> Detalles</a>
+                                <a href="Producto?id=${p.id}" class="bg-[#0b0c0b] hover:bg-[#141614] border border-red-800/50 text-gray-300 hover:text-white text-sm font-semibold py-3 rounded-xl transition-all text-center no-underline flex items-center justify-center gap-2"><i class="fas fa-info-circle"></i> Detalles</a>
                             </div>
                         `}
                         ${isAdmin(currentUser) ? `<button onclick="deleteProduct('${p.id}')" class="w-full mt-3 bg-transparent border border-red-900/50 hover:border-red-500 hover:bg-red-950/30 text-red-300 text-xs font-semibold py-2 rounded-xl transition-all"><i class="fas fa-trash mr-1"></i> Eliminar</button>` : ''}

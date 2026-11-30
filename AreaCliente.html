@@ -40,7 +40,7 @@
         
         /* Estilos Generales */
         * { font-family: 'Inter', sans-serif; }
-        body { background: linear-gradient(135deg, #050507 0%, #150a0a 100%); color: #e2e8f0; }
+        body { background: linear-gradient(135deg, #0b0c0b 0%, #0b0c0b 100%); color: #e2e8f0; }
         
         /* Sidebar & Cards */
         .sidebar { background: rgba(10, 5, 5, 0.95); backdrop-filter: blur(10px); border-right: 1px solid rgba(50,217,46, 0.1); }
@@ -62,7 +62,7 @@
         
         /* Scrollbar Personalizado */
         ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: #0a0505; }
+        ::-webkit-scrollbar-track { background: #0b0c0b; }
         ::-webkit-scrollbar-thumb { background: #1a7a18; border-radius: 4px; }
         ::-webkit-scrollbar-thumb:hover { background: #4be447; }
 
@@ -72,7 +72,7 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         
         .review-modal-content { 
-            background: linear-gradient(135deg, #150a0a 0%, #0d0505 100%); 
+            background: linear-gradient(135deg, #0b0c0b 0%, #0b0c0b 100%); 
             border: 2px solid #2ab826; 
             border-radius: 16px; 
             padding: 32px; 
@@ -146,7 +146,7 @@
         }
         .custom-modal-overlay.active { display: flex; }
         .custom-modal {
-            background: linear-gradient(135deg, #150a0a 0%, #0d0505 100%);
+            background: linear-gradient(135deg, #0b0c0b 0%, #0b0c0b 100%);
             border: 2px solid #2ab826;
             border-radius: 16px;
             padding: 32px;
@@ -186,6 +186,7 @@
             background: rgba(255, 255, 255, 0.15);
         }
     </style>
+<style>@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }</style>
 </head>
 <body class="min-h-screen flex">
 
@@ -208,7 +209,7 @@
                 <a href="#" onclick="goToDiscord()" class="nav-item flex items-center gap-3 px-3 py-2.5 rounded-lg text-gray-300"><i class="fab fa-discord w-5"></i><span>Discord</span></a>
             </nav>
         </div>
-        <div class="absolute bottom-0 left-0 right-0 p-4 border-t border-red-900/20 bg-[#0a0505]/50">
+        <div class="absolute bottom-0 left-0 right-0 p-4 border-t border-red-900/20 bg-[#0b0c0b]/50">
             <div class="flex items-center gap-3 px-3 py-2 rounded-lg bg-red-900/10 border border-red-900/20">
                 <img id="sidebar-avatar" src="" alt="User" class="w-10 h-10 rounded-full border-2 border-red-600 object-cover">
                 <div class="flex-1 min-w-0">
@@ -222,7 +223,13 @@
 
     <!-- Main Content -->
     <main class="main-content flex-1 md:ml-64 min-h-screen flex flex-col">
-        <header class="border-b border-red-900/20 px-8 py-6 bg-[#0a0505]/30 backdrop-blur-sm sticky top-0 z-40">
+        <div class="v2-topbar overflow-hidden border-b border-[#1d201e] bg-[#0b0c0b]">
+  <div class="v2-topbar-track flex gap-8 whitespace-nowrap py-2 text-xs text-[#8f9792] animate-[marquee_28s_linear_infinite]">
+    <span>? Scripts premium para FiveM</span><span>? Entrega inmediata</span><span>? Soporte de por vida</span><span>? Licencia protegida</span><span>? PayPal y tarjetas</span><span>? Panel de administraci?n</span>
+    <span aria-hidden="true">? Scripts premium para FiveM</span><span aria-hidden="true">? Entrega inmediata</span><span aria-hidden="true">? Soporte de por vida</span><span aria-hidden="true">? Licencia protegida</span><span aria-hidden="true">? PayPal y tarjetas</span><span aria-hidden="true">? Panel de administraci?n</span>
+  </div>
+</div>
+<header class="border-b border-red-900/20 px-8 py-6 bg-[#0b0c0b]/30 backdrop-blur-sm sticky top-0 z-40">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                 <div>
                     <h1 class="text-2xl font-bold text-white mb-1">Bienvenido, <span id="header-username" class="gradient-text">usuario</span><span id="header-admin-badge" class="admin-badge hidden ml-2">ADMIN</span></h1>
@@ -326,7 +333,7 @@
                         <h2 class="text-4xl font-black text-white mb-4 tracking-wider gradient-text">PRÓXIMAMENTE</h2>
                         
                         <div class="max-w-md mx-auto mt-8">
-                            <div class="bg-[#0d0505] border border-red-600/30 p-4 rounded-lg">
+                            <div class="bg-[#0b0c0b] border border-red-600/30 p-4 rounded-lg">
                                 <p class="text-gray-300 text-lg font-medium leading-relaxed">
                                     Esto es para enviar un ticket a discord esta en matemineto
                                 </p>
@@ -366,7 +373,7 @@
 
     <!-- Login Modal -->
     <div id="login-modal" class="hidden fixed inset-0 bg-black/90 z-[60] flex items-center justify-center px-4 backdrop-blur-sm">
-        <div class="max-w-md w-full bg-[#150a0a] border border-red-600/30 rounded-2xl p-8 text-center">
+        <div class="max-w-md w-full bg-[#0b0c0b] border border-red-600/30 rounded-2xl p-8 text-center">
             <img src="files/XF_LOGO.png" alt="XF CODE" class="mx-auto w-20 h-20 rounded-xl mb-6 object-cover">
             <h1 class="text-3xl font-black text-white mb-2">XF <span class="text-red-500">CODE</span></h1>
             <p class="text-gray-400 text-sm mb-8">Inicia sesión para acceder</p>
@@ -846,9 +853,9 @@
                         const priceDisplay = (!isNaN(numericPrice) && numericPrice > 0) ? 'Listo' : 'Gratis';
                         const priceClass = (!isNaN(numericPrice) && numericPrice > 0) ? 'text-green-400 font-bold' : 'text-white font-bold';
 
-                        return `<div class="bg-[#0d0505] border border-red-900/30 rounded-xl p-4 flex items-center justify-between hover:border-red-600/50 transition-all">
+                        return `<div class="bg-[#0b0c0b] border border-red-900/30 rounded-xl p-4 flex items-center justify-between hover:border-red-600/50 transition-all">
                             <div class="flex items-center gap-4">
-                                <div class="w-16 h-16 rounded-lg bg-[#150a0a] border border-red-900/20 overflow-hidden">
+                                <div class="w-16 h-16 rounded-lg bg-[#0b0c0b] border border-red-900/20 overflow-hidden">
                                     <img src="${item.image_url || 'https://via.placeholder.com/64'}" class="w-full h-full object-cover" onerror="this.src='https://via.placeholder.com/64'">
                                 </div>
                                 <div>

@@ -42,7 +42,7 @@
     
     <style>
         :root {
-            --bg-body: #050507;
+            --bg-body: #0b0c0b;
             --bg-card: rgba(20, 10, 10, 0.6);
             --primary: #32d92e;
             --text-muted: #9496a1;
@@ -53,7 +53,7 @@
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
-            background-color: #050507;
+            background-color: #0b0c0b;
             color: #f3f4f6;
             font-family: 'Manrope', system-ui, sans-serif;
             min-height: 100vh;
@@ -118,7 +118,7 @@
             right: -400px;
             width: 350px; 
             height: 100vh; 
-            background: linear-gradient(180deg, #150a0a 0%, #0a0505 100%); 
+            background: linear-gradient(180deg, #0b0c0b 0%, #0b0c0b 100%); 
             border-left: 1px solid rgba(50,217,46, 0.3); 
             box-shadow: -10px 0 40px rgba(0,0,0,0.8); 
             z-index: 101; 
@@ -204,8 +204,9 @@
             .filter-panel { width: 100%; right: -100%; }
         }
     </style>
+<style>@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }</style>
 </head>
-<body class="min-h-screen flex flex-col bg-gradient-to-b from-[#150a0a] to-[#0a0505] relative">
+<body class="min-h-screen flex flex-col bg-gradient-to-b from-[#0b0c0b] to-[#0b0c0b] relative">
 
     <div class="bg-mesh">
         <div class="mesh-blob blob-1"></div>
@@ -222,7 +223,7 @@
                     <i class="fas fa-arrow-left"></i> Volver a la Tienda
                 </button>
                 <div class="grid md:grid-cols-2 gap-8 mb-8">
-                    <div class="bg-[#150a0a] border border-red-900/50 rounded-2xl p-6 relative overflow-hidden">
+                    <div class="bg-[#0b0c0b] border border-red-900/50 rounded-2xl p-6 relative overflow-hidden">
                         <div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-red-600/20 to-transparent"></div>
                         <div class="relative z-10">
                             <div class="gallery-container relative">
@@ -244,11 +245,11 @@
                             <button id="detail-buy-btn" onclick="buyFromDetail()" class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-3 transition-all shadow-lg shadow-red-900/30 text-lg">
                                 <i class="fab fa-discord text-xl"></i> Iniciar Sesión para Comprar
                             </button>
-                            <button onclick="closeProductDetailModal()" class="w-full bg-[#150a0a] border border-red-900/50 hover:border-red-600/50 text-gray-300 font-semibold py-4 rounded-xl transition-all">Volver a la Tienda</button>
+                            <button onclick="closeProductDetailModal()" class="w-full bg-[#0b0c0b] border border-red-900/50 hover:border-red-600/50 text-gray-300 font-semibold py-4 rounded-xl transition-all">Volver a la Tienda</button>
                         </div>
                     </div>
                 </div>
-                <div class="bg-[#150a0a] border border-red-900/50 rounded-2xl p-6 md:p-8">
+                <div class="bg-[#0b0c0b] border border-red-900/50 rounded-2xl p-6 md:p-8">
                     <div class="flex items-center gap-3 mb-6"><i class="fas fa-list-ul text-red-500 text-2xl"></i><h2 class="text-2xl font-bold text-white">Descripción del Producto</h2></div>
                     <div id="detail-description" class="text-gray-300 space-y-4 leading-relaxed"></div>
                 </div>
@@ -294,7 +295,13 @@
 
     <!-- MAIN CONTENT -->
     <div class="relative z-10 flex-grow flex flex-col">
-        <header class="bg-[#0d0505]/90 backdrop-blur border-b red-border sticky top-0 z-50 px-6 py-4 flex justify-between items-center">
+        <div class="v2-topbar overflow-hidden border-b border-[#1d201e] bg-[#0b0c0b]">
+  <div class="v2-topbar-track flex gap-8 whitespace-nowrap py-2 text-xs text-[#8f9792] animate-[marquee_28s_linear_infinite]">
+    <span>? Scripts premium para FiveM</span><span>? Entrega inmediata</span><span>? Soporte de por vida</span><span>? Licencia protegida</span><span>? PayPal y tarjetas</span><span>? Panel de administraci?n</span>
+    <span aria-hidden="true">? Scripts premium para FiveM</span><span aria-hidden="true">? Entrega inmediata</span><span aria-hidden="true">? Soporte de por vida</span><span aria-hidden="true">? Licencia protegida</span><span aria-hidden="true">? PayPal y tarjetas</span><span aria-hidden="true">? Panel de administraci?n</span>
+  </div>
+</div>
+<header class="bg-[#0b0c0b]/90 backdrop-blur border-b red-border sticky top-0 z-50 px-6 py-4 flex justify-between items-center">
             <div class="flex items-center gap-3 cursor-pointer" onclick="window.location.href='/'">
                 <img src="files/XF_LOGO.png" alt="XF CODE" class="w-9 h-9 rounded-lg object-cover">
                 <span class="text-white font-black tracking-widest text-lg">XF <span class="text-red-400">CODE</span></span>
@@ -305,14 +312,14 @@
                 <a href="/" class="hover:text-red-400 transition-colors">Preguntas</a>
             </nav>
             <div class="flex items-center gap-3">
-                <a href="Carrito" class="relative bg-[#150a0a] hover:bg-[#1a0a0a] border border-red-900/50 w-10 h-10 rounded-full flex items-center justify-center transition-all group">
+                <a href="Carrito" class="relative bg-[#0b0c0b] hover:bg-[#141614] border border-red-900/50 w-10 h-10 rounded-full flex items-center justify-center transition-all group">
                     <i class="fas fa-shopping-cart text-gray-300 group-hover:text-white transition-colors"></i>
                     <span id="cart-count" class="cart-badge hidden">0</span>
                 </a>
                 <button id="login-btn" onclick="window.location.href='Login'" class="bg-[#5865F2] hover:bg-[#4752C4] text-white font-bold py-2 px-5 rounded-lg flex items-center gap-2 transition-all text-sm shadow-lg shadow-blue-900/20">
                     <i class="fab fa-discord"></i> Acceder
                 </button>
-                <div id="user-section" class="hidden flex items-center gap-3 bg-[#150a0a] px-3 py-1.5 rounded-full border border-red-900/50 cursor-pointer hover:border-red-600 transition-all group" onclick="toggleUserPanel()">
+                <div id="user-section" class="hidden flex items-center gap-3 bg-[#0b0c0b] px-3 py-1.5 rounded-full border border-red-900/50 cursor-pointer hover:border-red-600 transition-all group" onclick="toggleUserPanel()">
                     <img id="user-avatar" src="" alt="Avatar" class="w-8 h-8 rounded-full border border-red-500 group-hover:border-red-400 transition-colors">
                     <div class="flex flex-col items-start leading-none">
                         <span id="user-name" class="text-white font-semibold text-sm pr-2 group-hover:text-red-300 transition-colors">...</span>
@@ -330,8 +337,8 @@
             <!-- Buscador y botón de filtros -->
             <div class="flex flex-col md:flex-row gap-3 mb-6">
                 <div class="flex-1 flex gap-3">
-                    <input id="search-input" oninput="renderProducts()" type="text" placeholder="Buscar productos..." class="flex-1 bg-[#150a0a] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500">
-                    <button onclick="toggleFilterPanel()" class="bg-[#150a0a] border border-red-950/40 hover:border-red-500 text-white px-4 py-3 rounded-xl transition-all flex items-center gap-2">
+                    <input id="search-input" oninput="renderProducts()" type="text" placeholder="Buscar productos..." class="flex-1 bg-[#0b0c0b] border border-red-950/40 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500">
+                    <button onclick="toggleFilterPanel()" class="bg-[#0b0c0b] border border-red-950/40 hover:border-red-500 text-white px-4 py-3 rounded-xl transition-all flex items-center gap-2">
                         <i class="fas fa-filter"></i> <span class="hidden sm:inline">Filtros</span>
                     </button>
                 </div>
@@ -343,7 +350,7 @@
         </section>
     </div>
 
-    <footer class="relative z-10 bg-[#080505] text-center py-6 border-t border-red-950/30 text-xs text-gray-500">
+    <footer class="relative z-10 bg-[#0b0c0b] text-center py-6 border-t border-red-950/30 text-xs text-gray-500">
         <p>&copy; 2026 XF CODE. Todos los derechos reservados.</p>
     </footer>
 
@@ -816,12 +823,12 @@
                 const alreadyOwned = currentUser && myAssignedProductIds.has(p.id);
                 
                 return `
-                <div class="bg-[#150a0a] border ${alreadyOwned ? 'border-green-600/50' : 'border-red-950/40'} rounded-2xl overflow-hidden shadow-xl group hover:border-red-600/40 transition-all relative">
+                <div class="bg-[#0b0c0b] border ${alreadyOwned ? 'border-green-600/50' : 'border-red-950/40'} rounded-2xl overflow-hidden shadow-xl group hover:border-red-600/40 transition-all relative">
                     ${alreadyOwned ? '<span class="absolute top-3 right-3 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full z-10"><i class="fas fa-check mr-1"></i>YA LO TIENE</span>' : ''}
                     ${discountBadge}
                     <div class="relative overflow-hidden cursor-pointer" onclick="showProductDetails('${p.id}')">
-                        <img src="${escapeHTML(p.image_url || '')}" alt="${escapeHTML(p.name)}" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300 bg-[#0d0505]">
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#150a0a] to-transparent opacity-60 pointer-events-none"></div>
+                        <img src="${escapeHTML(p.image_url || '')}" alt="${escapeHTML(p.name)}" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300 bg-[#0b0c0b]">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0b0c0b] to-transparent opacity-60 pointer-events-none"></div>
                     </div>
                     <div class="p-5">
                         <h4 class="text-xl font-bold text-white mb-2">${escapeHTML(p.name)}</h4>
@@ -833,12 +840,12 @@
                         ${alreadyOwned ? `
                             <div class="grid grid-cols-2 gap-2">
                                 <button onclick="window.location.href='AreaCliente'" class="bg-green-600 hover:bg-green-700 text-white text-sm font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2"><i class="fas fa-download"></i> Descargar</button>
-                                <button onclick="showProductDetails('${p.id}')" class="bg-[#0d0505] hover:bg-[#150a0a] border border-red-800/50 text-gray-300 text-sm font-semibold py-3 rounded-xl transition-all flex items-center justify-center gap-2"><i class="fas fa-eye"></i> Ver</button>
+                                <button onclick="showProductDetails('${p.id}')" class="bg-[#0b0c0b] hover:bg-[#0b0c0b] border border-red-800/50 text-gray-300 text-sm font-semibold py-3 rounded-xl transition-all flex items-center justify-center gap-2"><i class="fas fa-eye"></i> Ver</button>
                             </div>
                         ` : `
                             <div class="grid grid-cols-2 gap-2">
                                 <button onclick="addToCart('${p.id}')" class="bg-red-600 hover:bg-red-700 text-white text-sm font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2 shadow-lg shadow-red-900/30"><i class="fas fa-cart-plus"></i> Añadir</button>
-                                <button onclick="showProductDetails('${p.id}')" class="bg-[#0d0505] hover:bg-[#1a0a0a] border border-red-800/50 text-gray-300 hover:text-white text-sm font-semibold py-3 rounded-xl transition-all flex items-center justify-center gap-2"><i class="fas fa-info-circle"></i> Detalles</button>
+                                <button onclick="showProductDetails('${p.id}')" class="bg-[#0b0c0b] hover:bg-[#141614] border border-red-800/50 text-gray-300 hover:text-white text-sm font-semibold py-3 rounded-xl transition-all flex items-center justify-center gap-2"><i class="fas fa-info-circle"></i> Detalles</button>
                             </div>
                         `}
                     </div>

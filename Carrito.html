@@ -32,7 +32,7 @@
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
     
     <style>
-        :root { --bg-body: #1a0a0a; --primary: #32d92e; --border-color: rgba(50,217,46, 0.15); }
+        :root { --bg-body: #141614; --primary: #32d92e; --border-color: rgba(50,217,46, 0.15); }
         
         body { 
             background: linear-gradient(135deg, #2a0a0a 0%, #1a0505 50%, #0f0505 100%);
@@ -119,12 +119,19 @@
         
         header, main { position: relative; z-index: 1; }
     </style>
+<style>@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }</style>
 </head>
 <body class="min-h-screen flex flex-col">
 
     <div id="particles-container"></div>
 
-    <header class="bg-[#0d0505]/90 backdrop-blur border-b border-red-900/30 sticky top-0 z-50 px-6 py-4 flex justify-between items-center">
+    <div class="v2-topbar overflow-hidden border-b border-[#1d201e] bg-[#0b0c0b]">
+  <div class="v2-topbar-track flex gap-8 whitespace-nowrap py-2 text-xs text-[#8f9792] animate-[marquee_28s_linear_infinite]">
+    <span>? Scripts premium para FiveM</span><span>? Entrega inmediata</span><span>? Soporte de por vida</span><span>? Licencia protegida</span><span>? PayPal y tarjetas</span><span>? Panel de administraci?n</span>
+    <span aria-hidden="true">? Scripts premium para FiveM</span><span aria-hidden="true">? Entrega inmediata</span><span aria-hidden="true">? Soporte de por vida</span><span aria-hidden="true">? Licencia protegida</span><span aria-hidden="true">? PayPal y tarjetas</span><span aria-hidden="true">? Panel de administraci?n</span>
+  </div>
+</div>
+<header class="bg-[#0b0c0b]/90 backdrop-blur border-b border-red-900/30 sticky top-0 z-50 px-6 py-4 flex justify-between items-center">
         <a href="/" class="flex items-center gap-3 cursor-pointer hover:opacity-80 transition-opacity">
             <img src="files/XF_LOGO.png" alt="XF CODE" class="w-9 h-9 rounded-lg object-cover">
             <span class="text-white font-black tracking-widest text-lg">XF <span class="text-red-400">CODE</span></span>
@@ -441,7 +448,7 @@
                 const alreadyOwned = ownedProducts.has(item.id);
                 return `
                 <div class="cart-item rounded-xl p-4 flex items-center gap-4 ${alreadyOwned ? 'opacity-60' : ''}">
-                    <img src="${escapeHTML(item.image || '')}" alt="${escapeHTML(item.name)}" class="w-20 h-20 object-cover rounded-lg bg-[#0d0505]">
+                    <img src="${escapeHTML(item.image || '')}" alt="${escapeHTML(item.name)}" class="w-20 h-20 object-cover rounded-lg bg-[#0b0c0b]">
                     <div class="flex-grow min-w-0">
                         <h4 class="text-white font-bold text-lg truncate">${escapeHTML(item.name)}</h4>
                         <p class="${Number(item.price) === 0 ? 'text-green-400' : 'text-red-400'} font-bold text-xl">
