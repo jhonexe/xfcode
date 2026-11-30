@@ -1,0 +1,86 @@
+/* XF CODE skin - ETVX-inspired, red & black */
+:root {
+  --xf-bg: #0b0c0b;
+  --xf-card: #141614;
+  --xf-border: rgba(255,0,0,0.18);
+  --xf-accent: #ff0000;
+  --xf-accent-hover: #ff4040;
+  --xf-text: #eef1ef;
+  --xf-muted: #8f9792;
+  --xf-display: 'Unbounded', 'Manrope', system-ui, sans-serif;
+  --xf-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --xf-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+html, body {
+  background: var(--xf-bg);
+  color: var(--xf-text);
+  font-family: var(--xf-body);
+}
+
+h1, h2, h3, h4, .brand, .nav-link, .v2-topbar span {
+  font-family: var(--xf-display);
+}
+
+code, pre, .font-mono {
+  font-family: var(--xf-mono);
+}
+
+/* topbar */
+.v2-topbar {
+  background: #0b0c0b;
+  border-bottom: 1px solid var(--xf-border);
+}
+
+/* sticky header blur */
+header.sticky, header[class*="sticky"] {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* product cards lift */
+.product-card, [class*="rounded-2xl"][class*="overflow-hidden"] {
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.product-card:hover, [class*="rounded-2xl"][class*="overflow-hidden"]:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(255,0,0,0.18);
+  border-color: rgba(255,0,0,0.45);
+}
+
+/* buttons */
+button[class*="bg-red-600"], a[class*="bg-red-600"] {
+  box-shadow: 0 8px 24px rgba(255,0,0,0.25);
+}
+button[class*="bg-red-600"]:hover, a[class*="bg-red-600"]:hover {
+  filter: brightness(1.08);
+}
+
+/* inputs */
+input, textarea, select {
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+input:focus, textarea:focus, select:focus {
+  border-color: var(--xf-accent);
+  box-shadow: 0 0 0 3px rgba(255,0,0,0.18);
+  outline: none;
+}
+
+/* animated logo */
+img[src*="XF_LOGO_ANIM"] {
+  animation: logoFloat 3s ease-in-out infinite;
+  transform-origin: center;
+}
+@keyframes logoFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-3px) rotate(6deg); }
+}
+
+/* marquee */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-\[marquee_28s_linear_infinite\] {
+  animation: marquee 28s linear infinite;
+}

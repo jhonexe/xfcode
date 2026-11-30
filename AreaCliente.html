@@ -187,6 +187,7 @@
         }
     </style>
 <style>@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }</style>
+<link rel="stylesheet" href="xfcode-skin.css">
 </head>
 <body class="min-h-screen flex">
 
@@ -194,7 +195,7 @@
     <aside class="sidebar w-64 fixed left-0 top-0 h-full z-50 hidden md:block">
     <div class="p-6">
         <div class="flex items-center gap-3 mb-8 cursor-pointer" onclick="window.location.href='/'">
-            <img src="files/XF_LOGO.png" alt="XF CODE" class="w-10 h-10 rounded-lg object-cover shadow-lg shadow-red-900/50 bg-white">
+            <img src="files/XF_LOGO_ANIM.svg" alt="XF CODE" class="w-10 h-10 rounded-lg object-cover shadow-lg shadow-red-900/50 bg-white">
             <div>
                <span class="text-white font-bold text-base tracking-wide block">XF CODE</span>
                 <span id="admin-badge-sidebar" class="admin-badge hidden">ADMIN</span>
@@ -374,7 +375,7 @@
     <!-- Login Modal -->
     <div id="login-modal" class="hidden fixed inset-0 bg-black/90 z-[60] flex items-center justify-center px-4 backdrop-blur-sm">
         <div class="max-w-md w-full bg-[#0b0c0b] border border-red-600/30 rounded-2xl p-8 text-center">
-            <img src="files/XF_LOGO.png" alt="XF CODE" class="mx-auto w-20 h-20 rounded-xl mb-6 object-cover">
+            <img src="files/XF_LOGO_ANIM.svg" alt="XF CODE" class="mx-auto w-20 h-20 rounded-xl mb-6 object-cover">
             <h1 class="text-3xl font-black text-white mb-2">XF <span class="text-red-500">CODE</span></h1>
             <p class="text-gray-400 text-sm mb-8">Inicia sesión para acceder</p>
             <button onclick="redirectToDiscord()" class="w-full bg-[#5865F2] hover:bg-[#4752C4] text-white font-bold py-3.5 px-6 rounded-xl flex items-center justify-center gap-3"><i class="fab fa-discord text-xl"></i> Iniciar Sesión</button>
